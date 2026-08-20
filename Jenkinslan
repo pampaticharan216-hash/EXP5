@@ -1,15 +1,17 @@
-pipeline{
-agent.any
-stages{
-stage('comple'){
-steps{
-sh 'javac Helloworld.java'
-}
-}
-stage('run'){
-steps{
-sh 'java Helloworld'
-}
-}
-}
+ppipeline {
+    agent any
+
+    stages {
+        stage('Compile') {
+            steps {
+                sh 'javac Helloworld.java'
+            }
+        }
+
+        stage('Run') {
+            steps {
+                sh 'java Helloworld'
+            }
+        }
+    }
 }
